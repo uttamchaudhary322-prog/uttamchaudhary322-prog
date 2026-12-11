@@ -1,54 +1,42 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Hey, I'm Uttam Verma 👋
 
-### Frontend Developer | React.js | JavaScript | C++ & DSA
+### Frontend Developer | React.js | JavaScript | GSAP | C++ & DSA
 
-**Building interactive web experiences and learning by creating real-world projects.**
+Building responsive, interactive web experiences with React and modern frontend tools.
 
-<p>
-  <a href="https://github.com/uttamchaudhary322-prog">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://www.linkedin.com/in/uttam87567/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/dsa.with.uttam/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="https://www.instagram.com/uttamchaudhary484/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
+\<p>
+&#x20; \<a href="[https://github.com/uttamchaudhary322-prog](https://github.com/uttamchaudhary322-prog)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/uttamverma87567/](https://www.linkedin.com/in/uttamverma87567/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/dsa.with.uttam/](https://www.instagram.com/dsa.with.uttam/)">
+&#x20;   \<img src="[https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="DSA Instagram">
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/uttamchaudhary484/](https://www.instagram.com/uttamchaudhary484/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="Instagram">
+&#x20; \</a>
+\</p>
 
-</div>
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech Information Technology student at **KNIT Sultanpur, India**, interested in frontend development, software engineering, and problem-solving.
+I'm a B.Tech Information Technology student at **KNIT Sultanpur, India**, focused on frontend development and problem-solving.
 
-I enjoy turning ideas into functional and visually appealing web applications. My primary focus is building responsive interfaces, interactive experiences, and API-integrated applications using modern frontend technologies.
+I enjoy building responsive React applications, integrating APIs, and creating polished user experiences with animation and thoughtful interactions. I also practice Data Structures & Algorithms using C++.
 
-I'm continuously improving my development skills through practical projects, experimentation, and problem-solving.
-
-- 🎓 B.Tech in Information Technology.
-- ⚛️ Focused on React.js and modern frontend development.
-- 🎨 Interested in interactive UI and GSAP animations.
-- 🔌 Working with REST APIs and backend fundamentals.
-- 💻 Practicing Data Structures & Algorithms using C++.
-- 🚀 Interested in building useful applications and exploring new technologies.
-
----
-
-## 🌐 Community Involvement
-
-### Google Developer Groups on Campus (GDG on Campus)
-**KNIT Sultanpur — Web Developer**
-
-- Member of the campus developer community.
-- Involved in the campus developer ecosystem and technical initiatives.
+- ⚛️ Frontend development with React, JavaScript, and Tailwind CSS.
+- 🎬 Creating interactive interfaces with GSAP.
+- 🔌 Integrating REST APIs into web applications.
+- 💻 Practicing DSA and competitive programming with C++.
+- 🌱 Learning through practical projects and open-source contributions.
+- 🤝 Active in developer communities and collaborative projects.
 
 ---
 
@@ -56,34 +44,53 @@ I'm continuously improving my development skills through practical projects, exp
 
 ### Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite" alt="Frontend Technologies">
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" alt="Frontend technologies">
+\</p>
 
-### Programming Languages
+### Programming & Problem Solving
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp" alt="C++">
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" alt="C++">
+\</p>
 
-### Backend & Database (Learning)
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" alt="Backend Technologies">
-</p>
+- Data Structures & Algorithms
+- Competitive Programming
+- REST API Integration
+- GSAP Animations
+- Axios
 
 ### Tools & Platforms
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Development Tools">
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva)" alt="Development tools">
+\</p>
 
-### Additional Technologies
+---
 
-- GSAP
-- Axios
-- REST API Integration
-- Responsive Web Design
+## 🌍 Community & Leadership
+
+### Mergio-26 — Organizer & Contributor
+
+Part of the team organizing the Mergio open-source contribution program. I also contribute code to the platform.
+
+- Contributed a mobile-menu accessibility improvement.
+- Implemented a dynamic accessible label and Escape-key closing behavior.
+- [Merged PR #138](https://github.com/mergio-org/Mergio-26/pull/138)
+
+### Google Developer Groups on Campus — Web Developer
+
+**KNIT Sultanpur**
+
+- Involved in the campus developer community.
+- Participate in technical initiatives and collaborative learning.
+
+---
+
+## 🏅 Achievements
+
+- 🦈 **GitHub Pull Shark** — Unlocked after contributing merged pull requests.
+- 🚀 **Smart India Hackathon (SIH) Internal Hackathon** — Our team was selected to submit its project presentation for second-round evaluation.
 
 ---
 
@@ -94,6 +101,7 @@ I'm continuously improving my development skills through practical projects, exp
 A responsive photography gallery that dynamically fetches images using an external API.
 
 **Key Features**
+
 - Dynamic image fetching using Axios.
 - Pagination with 20 images per page.
 - Responsive image grid.
@@ -102,8 +110,8 @@ A responsive photography gallery that dynamically fetches images using an extern
 
 **Tech:** React, Vite, Tailwind CSS, GSAP, Axios.
 
-[![GitHub](https://img.shields.io/badge/Source%20Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Image-Gallery)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=flat)](https://image-gallery-eta-nine.vercel.app/)
+\
+
 
 ---
 
@@ -112,6 +120,7 @@ A responsive photography gallery that dynamically fetches images using an extern
 A simple and responsive notes application for creating, viewing, and deleting notes.
 
 **Key Features**
+
 - Create notes with titles and descriptions.
 - Display notes dynamically.
 - Delete individual notes.
@@ -119,16 +128,17 @@ A simple and responsive notes application for creating, viewing, and deleting no
 
 **Tech:** React, JavaScript, Tailwind CSS.
 
-[![GitHub](https://img.shields.io/badge/Source%20Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Task_Notes)
-[![Live Demo](https://img.shields.io/badge/Live-Demo-2ea44f?style=flat)](https://task-notes-gilt.vercel.app/)
+\
+
 
 ---
 
 ### 3. DSA with Uttam
 
-A dedicated repository documenting my journey through C++ fundamentals, Data Structures & Algorithms, and problem-solving.
+A repository documenting my journey through C++ fundamentals, Data Structures & Algorithms, and problem-solving.
 
 **Key Topics**
+
 - C++ fundamentals.
 - Arrays and Strings.
 - Searching and Sorting.
@@ -137,7 +147,7 @@ A dedicated repository documenting my journey through C++ fundamentals, Data Str
 
 **Tech:** C++, STL, Data Structures & Algorithms.
 
-[![GitHub](https://img.shields.io/badge/Explore-Repository-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/dsa-with-uttam)
+
 
 ---
 
@@ -147,77 +157,51 @@ A collection of frontend recreations inspired by existing websites and digital e
 
 **Tech:** HTML, CSS, JavaScript and other web technologies.
 
-[![GitHub](https://img.shields.io/badge/Explore-Repository-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/My-all-CLONE-Projects)
+
 
 ---
 
-## 🌍 Open Source Contributions
+## 🔓 Open Source Contributions
 
-### 1. Penthera — First Merged Contribution
-
-Contributed to [Penthera](https://github.com/danoszz/penthera),
-an open-source security reporting project.
-
-**Issue:** [#230 — An empty duration prints ", " in the Markdown report](https://github.com/danoszz/penthera/issues/230)
-
-**My contribution:**
-- Fixed the missing-duration fallback in Markdown reports.
-- Added a regression test to verify the expected output.
-- Added the required changelog entry.
-- Addressed maintainer review feedback.
-
-**Pull Request:** [#239 — Show dash for missing duration](https://github.com/danoszz/penthera/pull/239)
-
-**Status:** ✅ Merged
+| Project                                              | Contribution                                                                                                                                                                                                                 | Status   |
+| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| [Penthera](https://github.com/danoszz/penthera)      | Fixed the missing-duration fallback in Markdown reports, added a regression test and changelog entry. [Issue #230](https://github.com/danoszz/penthera/issues/230) · [PR #239](https://github.com/danoszz/penthera/pull/239) | ✅ Merged |
+| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Improved mobile-menu accessibility with a dynamic accessible name and Escape-key handling. [Issue #47](https://github.com/mergio-org/Mergio-26/issues/47) · [PR #138](https://github.com/mergio-org/Mergio-26/pull/138)      | ✅ Merged |
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Currently Improving
 
-- Improving React architecture and component development.
-- Building more interactive web experiences with GSAP.
-- Strengthening JavaScript concepts.
-- Learning backend development with Node.js and Express.
-- Working with MongoDB and API integration.
-- Improving problem-solving skills through C++ and DSA.
+- React architecture, reusable components, and frontend best practices.
+- JavaScript fundamentals and browser APIs.
+- UI animation and interaction design with GSAP.
+- Accessibility and responsive web development.
+- C++ problem-solving, DSA, and competitive programming.
 
 ---
 
 ## 🎯 Current Goals
 
-- Build more complete and practical web applications.
-- Improve frontend development and UI engineering skills.
-- Strengthen backend development fundamentals.
-- Develop better problem-solving and coding skills.
-- Contribute to meaningful open-source projects.
+- Build complete, production-minded React applications.
+- Strengthen frontend engineering and UI implementation skills.
+- Make meaningful contributions to open-source projects.
+- Improve problem-solving through consistent DSA practice.
+- Collaborate with developers and contribute to technical communities.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with developers, learning new technologies, collaborating on projects, and sharing knowledge.
+I'm interested in frontend development, open-source collaboration, building useful products, and learning with other developers.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/uttam87567/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
-  </a>
-  <a href="https://www.instagram.com/dsa.with.uttam/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram" alt="Instagram">
-  </a>
-  <a href="https://github.com/uttamchaudhary322-prog">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://www.instagram.com/uttamchaudhary484/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/uttamverma87567/](https://www.linkedin.com/in/uttamverma87567/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a>   \<a href="[https://github.com/uttamchaudhary322-prog](https://github.com/uttamchaudhary322-prog)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="[https://www.instagram.com/dsa.with.uttam/](https://www.instagram.com/dsa.with.uttam/)">     \<img src="[https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="DSA Instagram">   \</a>   \<a href="[https://www.instagram.com/uttamchaudhary484/](https://www.instagram.com/uttamchaudhary484/)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="Instagram">   \</a> \</p>
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### 💡 Build. Learn. Solve. Improve.
+### 💡 Build. Learn. Contribute. Improve.
 
-*Learning by building, one project at a time.*
+*Learning by building, one contribution at a time.*
 
-</div>
+\</div>
