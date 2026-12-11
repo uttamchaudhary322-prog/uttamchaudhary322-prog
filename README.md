@@ -1,4 +1,5 @@
-&#x20;\<div align="center">
+
+<div align="center">
 
 # Hey, I'm Uttam Verma 👋
 
@@ -6,22 +7,12 @@
 
 Building responsive, interactive web experiences with React and modern frontend tools.
 
-\<p>
-&#x20; \<a href="[https://github.com/uttamchaudhary322-prog](https://github.com/uttamchaudhary322-prog)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub">
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/uttamverma87567/](https://www.linkedin.com/in/uttamverma87567/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/dsa.with.uttam/](https://www.instagram.com/dsa.with.uttam/)">
-&#x20;   \<img src="[https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="DSA Instagram">
-&#x20; \</a>
-&#x20; \<a href="[https://www.instagram.com/uttamchaudhary484/](https://www.instagram.com/uttamchaudhary484/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="Instagram">
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/uttamchaudhary322-prog)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uttamverma87567/)
+[![Instagram](https://img.shields.io/badge/DSA_Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/dsa.with.uttam/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/uttamchaudhary484/)
 
-\</div>
+</div>
 
 ---
 
@@ -44,15 +35,11 @@ I enjoy building responsive React applications, integrating APIs, and creating p
 
 ### Frontend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)" alt="Frontend technologies">
-\</p>
+![Frontend Technologies](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite)
 
 ### Programming & Problem Solving
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" alt="C++">
-\</p>
+![C++](https://skillicons.dev/icons?i=cpp)
 
 - Data Structures & Algorithms
 - Competitive Programming
@@ -62,9 +49,7 @@ I enjoy building responsive React applications, integrating APIs, and creating p
 
 ### Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva)" alt="Development tools">
-\</p>
+![Development Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,canva)
 
 ---
 
@@ -89,7 +74,7 @@ Part of the team organizing the Mergio open-source contribution program. I also 
 
 ## 🏅 Achievements
 
-- 🦈 **GitHub Pull Shark** — Unlocked after contributing merged pull requests.
+- 🦈 **GitHub Pull Shark** — Unlocked through merged pull requests.
 - 🚀 **Smart India Hackathon (SIH) Internal Hackathon** — Our team was selected to submit its project presentation for second-round evaluation.
 
 ---
@@ -110,8 +95,7 @@ A responsive photography gallery that dynamically fetches images using an extern
 
 **Tech:** React, Vite, Tailwind CSS, GSAP, Axios.
 
-\
-
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Image-Gallery)
 
 ---
 
@@ -128,8 +112,7 @@ A simple and responsive notes application for creating, viewing, and deleting no
 
 **Tech:** React, JavaScript, Tailwind CSS.
 
-\
-
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Task_Notes)
 
 ---
 
@@ -147,7 +130,7 @@ A repository documenting my journey through C++ fundamentals, Data Structures & 
 
 **Tech:** C++, STL, Data Structures & Algorithms.
 
-
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/dsa-with-uttam)
 
 ---
 
@@ -155,18 +138,18 @@ A repository documenting my journey through C++ fundamentals, Data Structures & 
 
 A collection of frontend recreations inspired by existing websites and digital experiences.
 
-**Tech:** HTML, CSS, JavaScript and other web technologies.
+**Tech:** HTML, CSS, JavaScript, React and other web technologies.
 
-
+[![Explore Repository](https://img.shields.io/badge/Explore-Repository-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/My-all-CLONE-Projects)
 
 ---
 
 ## 🔓 Open Source Contributions
 
-| Project                                              | Contribution                                                                                                                                                                                                                 | Status   |
-| ---------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| [Penthera](https://github.com/danoszz/penthera)      | Fixed the missing-duration fallback in Markdown reports, added a regression test and changelog entry. [Issue #230](https://github.com/danoszz/penthera/issues/230) · [PR #239](https://github.com/danoszz/penthera/pull/239) | ✅ Merged |
-| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Improved mobile-menu accessibility with a dynamic accessible name and Escape-key handling. [Issue #47](https://github.com/mergio-org/Mergio-26/issues/47) · [PR #138](https://github.com/mergio-org/Mergio-26/pull/138)      | ✅ Merged |
+| Project | Contribution | Status |
+|---|---|---|
+| [Penthera](https://github.com/danoszz/penthera) | Fixed missing-duration fallback in Markdown reports, added a regression test and changelog entry. [Issue #230](https://github.com/danoszz/penthera/issues/230) · [PR #239](https://github.com/danoszz/penthera/pull/239) | ✅ Merged |
+| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Improved mobile-menu accessibility with a dynamic accessible name and Escape-key handling. [Issue #47](https://github.com/mergio-org/Mergio-26/issues/47) · [PR #138](https://github.com/mergio-org/Mergio-26/pull/138) | ✅ Merged |
 
 ---
 
@@ -194,14 +177,14 @@ A collection of frontend recreations inspired by existing websites and digital e
 
 I'm interested in frontend development, open-source collaboration, building useful products, and learning with other developers.
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/uttamverma87567/](https://www.linkedin.com/in/uttamverma87567/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn">   \</a>   \<a href="[https://github.com/uttamchaudhary322-prog](https://github.com/uttamchaudhary322-prog)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub">   \</a>   \<a href="[https://www.instagram.com/dsa.with.uttam/](https://www.instagram.com/dsa.with.uttam/)">     \<img src="[https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/DSA%20Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="DSA Instagram">   \</a>   \<a href="[https://www.instagram.com/uttamchaudhary484/](https://www.instagram.com/uttamchaudhary484/)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram)" alt="Instagram">   \</a> \</p>
+<div align="center">
 
----
-
-\<div align="center">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/uttamverma87567/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/uttamchaudhary322-prog)
+[![Instagram](https://img.shields.io/badge/DSA_Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/dsa.with.uttam/)
 
 ### 💡 Build. Learn. Contribute. Improve.
 
 *Learning by building, one contribution at a time.*
 
-\</div>
+</div>
