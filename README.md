@@ -144,12 +144,15 @@ A collection of frontend recreations inspired by existing websites and digital e
 
 ---
 
+
 ## 🔓 Open Source Contributions
 
 | Project | Contribution | Status |
 |---|---|---|
 | [Penthera](https://github.com/danoszz/penthera) | Fixed missing-duration fallback in Markdown reports, added a regression test and changelog entry. [Issue #230](https://github.com/danoszz/penthera/issues/230) · [PR #239](https://github.com/danoszz/penthera/pull/239) | ✅ Merged |
-| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Improved mobile-menu accessibility with a dynamic accessible name and Escape-key handling. [Issue #47](https://github.com/mergio-org/Mergio-26/issues/47) · [PR #138](https://github.com/mergio-org/Mergio-26/pull/138) | ✅ Merged |
+| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Improved mobile-menu accessibility and Escape-key handling. [Issue #47](https://github.com/mergio-org/Mergio-26/issues/47) · [PR #138](https://github.com/mergio-org/Mergio-26/pull/138) | ✅ Merged |
+| [Mergio-26](https://github.com/mergio-org/Mergio-26) | Redesigned the project README, improved visual organization, and added official social links and organizing team contacts. [PR #148](https://github.com/mergio-org/Mergio-26/pull/148) | ✅ Merged |
+
 
 ---
 
