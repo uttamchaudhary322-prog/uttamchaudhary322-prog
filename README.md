@@ -95,6 +95,8 @@ A responsive photography gallery that dynamically fetches images using an extern
 
 **Tech:** React, Vite, Tailwind CSS, GSAP, Axios.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-2ea44f?style=flat)](https://image-gallery-eta-nine.vercel.app/)
+
 [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Image-Gallery)
 
 ---
@@ -111,6 +113,8 @@ A simple and responsive notes application for creating, viewing, and deleting no
 - Clean and responsive interface.
 
 **Tech:** React, JavaScript, Tailwind CSS.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-2ea44f?style=flat)](https://task-notes-gilt.vercel.app/)
 
 [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=flat&logo=github)](https://github.com/uttamchaudhary322-prog/Task_Notes)
 
